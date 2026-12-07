@@ -163,6 +163,18 @@ recommendations in `recommendations/business-recommendations.md` Section
   and the benchmark this project's scenario modeling later extends to a
   second, structurally similar defect.
 
+## Key Charts
+
+All charts use simulated data and the SQL output in `sql/query-results.md`.
+
+![Three failure reasons account for 55.5% of failure events](docs/figures/01-failure-reason-pareto.png)
+
+![Risk ranks 4th by event count but 1st by dollar value](docs/figures/02-volume-vs-value-by-category.png)
+
+![21.6% of customers account for 73.6% of failed value](docs/figures/03-repeat-failure-concentration.png)
+
+![PROCESSING_ERROR events per day before and after the internal fix](docs/figures/04-processing-error-before-after.png)
+
 ## Business Impact
 
 All figures **simulated**; tiers kept explicit throughout.
